@@ -6,6 +6,7 @@ Create product-focused lifestyle or studio compositions from product and optiona
 
 ## Related Projects
 
+- [Product Photography API on Hugging Face](https://huggingface.co/Muapi/Product-Photography-API)
 - [Virtual-Try-On-API](https://github.com/Anil-matcha/Virtual-Try-On-API)
 - [Image-Upscaler-API](https://github.com/Anil-matcha/Image-Upscaler-API)
 
